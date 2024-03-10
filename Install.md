@@ -9,4 +9,4 @@ Windows
 * Several different Netmy installations may conflict with each other. You should avoid using a system-wide installation if the user has a user-only installation, and avoid both a system-wide and user-only installation in the case of a portable installation.
 
 
-# Download the _`.exe`_ Installer of either the [latest Production](https://github.com/) or [Testing]() for Windows.
+Download the _`.exe`_ Installer of either the [latest Production](https://github.com/) or [Testing]() for Windows.
