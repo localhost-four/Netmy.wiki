@@ -1,7 +1,7 @@
 # File for hosting startup parameters
 The initial form for filling in this file:
-<code>
-1. _```{\rtf1}```_ <br>
+
+<code>1. _```{\rtf1}```_ <br>
 2. _```host = 127.0.0.1```_ <br>
 3. _```port = 3000```_ <br>
 4. _```timeout = 3080```_ <br>
