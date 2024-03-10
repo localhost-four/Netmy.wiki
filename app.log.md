@@ -1,4 +1,4 @@
-File for storing the launch results<br>
+# File for storing the launch results<br>
 ![image](https://github.com/localhost-four/Netmy/assets/119116574/4b564c3c-07dd-409f-8879-b984f3fd3719)
 <br>It stores information on the results obtained when starting the hosting<br>
 1. 2024-03-10 20:44:04,743 - INFO - launch_GUI
