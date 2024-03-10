@@ -1,7 +1,7 @@
 file for adding objects to favorites for network scanning
 The form for filling in this file:
-
-<code>1. 127.0.0.1
+<code>
+1. 127.0.0.1
 
 1. #D-Link
 1. 192.168.0.1
