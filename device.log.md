@@ -1,4 +1,4 @@
-file for adding objects to favorites for network scanning
+# File for adding objects to favorites for network scanning
 The form for filling in this file:
 <br>
 <code>_`127.0.0.1`_
