@@ -3,4 +3,4 @@ It is inconvenient to store the icon of the application itself in the hash table
 <br>
 ![image](https://github.com/localhost-four/Netmy/assets/119116574/163d5f65-f0c5-4406-a3cc-d2db7075e2cd)
 <br>
-Be sure to use the .ico format, otherwise there will be problems.
+Be sure to use the _`.ico`_ format, otherwise there will be problems.
