@@ -10,5 +10,4 @@ The initial form for filling in this file:
 7. _```duration = 600```_ <br>
 8. _```.```_<br>
 9. _```frequency3 = 300```_ <br>
-10. _```duration3 = 100```_
-</code>
+10. _```duration3 = 100```_</code>
